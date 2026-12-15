@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jerome Delivery</title>
+    <link rel="stylesheet" href="assets/css/style.css" type="text/css">
+</head>
+
+<body>
+
+<header>
+    <h2 class="logo">JeromeDelivery</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#order">Order</a>
+        <a href="#dashboard">My Orders</a>
+    </nav>
+
+    <a href="#account" class="nav-btn">My Account</a>
+</header>
+
+<!-- HOME SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-text">
+        <h1>We Deliver Happiness
+            <span>To Your Doorstep!</span>
+        </h1>
+
+        <p>
+         Jerome Delivery makes shopping and
+            delivery easier. Get your goods and
+            packages delivered safely and quickly.
+        </p>
+
+        <a href="#order" class="main-btn">Order Now</a>
+        <a href="#services" class="secondary-btn">Explore Services</a>
+    </div>
+
+    <div class="hero-image">
+        🚚
+    </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+    <h2>About Jerome</h2>
+
+    <p>
+        Jerome Delivery is a reliable delivery
+        service company that connects customers
+        with the goods and services they need.
+        We deliver directly to your doorstep.
+    </p>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services" id="services">
+
+    <h2>Our Services</h2>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <div class="service-icon">🍔</div>
+            <h3>Food Delivery</h3>
+            <p>Get your favourite meals delivered.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🛒</div>
+            <h3>Grocery Delivery</h3>
+            <p>We bring your groceries to your home.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">📦</div>
+            <h3>Parcel Delivery</h3>
+            <p>Send and receive packages safely.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🛍️</div>
+            <h3>Shopping Delivery</h3>
+            <p>We shop for you and deliver to you.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ORDER SECTION -->
+<section class="order-section" id="order">
+
+    <h2>Place Your Delivery Order</h2>
+    <p>Complete the form below to request a delivery.</p>
+
+    <form id="orderForm">
+
+        <input type="text" id="customerName"
+        placeholder="Your Full Name" required>
+
+        <input type="tel" id="customerPhone"
+        placeholder="Your Phone Number" required>
+
+        <select id="serviceType" required>
+            <option value="">Select Delivery Service</option>
+            <option>Food Delivery</option>
+            <option>Grocery Delivery</option>
+            <option>Parcel Delivery</option>
+            <option>Shopping Delivery</option>
+        </select>
+
+        <input type="text" id="pickup"
+        placeholder="Pickup Location" required>
+
+        <input type="text" id="destination"
+        placeholder="Delivery Location" required>
+
+        <textarea id="orderDetails"
+        placeholder="Describe what you want delivered"
+        required></textarea>
+
+        <button type="submit">Submit Order</button>
+
+    </form>
+
+    <p id="orderMessage"></p>
+
+    <div class="whatsapp-box">
+        <h3>Prefer WhatsApp?</h3>
+        <p>Place your order directly through WhatsApp.</p>
+
+        <button type="button" id="whatsappBtn"
+        class="whatsapp-btn">
+            Order Through WhatsApp
+        </button>
+    </div>
+
+</section>
+
+<!-- ACCOUNT SECTION -->
+<section class="account-section" id="account">
+
+    <h2>Customer Account</h2>
+    <p>Enter your details to create or access your local customer profile.</p>
+
+    <form id="accountForm">
+
+        <input type="text" id="accountName"
+        placeholder="Full Name" required>
+
+        <input type="tel" id="accountPhone"
+        placeholder="Phone Number" required>
+
+        <button type="submit">Save My Account</button>
+
+    </form>
+
+    <p id="accountMessage"></p>
+
+</section>
+
+<!-- CUSTOMER DASHBOARD -->
+<section class="dashboard" id="dashboard">
+
+    <h2>My Delivery Dashboard</h2>
+
+    <div id="customerInfo">
+        Please save your customer account first.
+    </div>
+
+    <h3>My Orders</h3>
+
+    <div id="ordersList">
+        <p>No orders to display yet.</p>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+    <h2>Jerome Delivery</h2>
+    <p>Fast, Safe and Reliable Delivery.</p>
+    <p>©️ 2026 Jerome Delivery. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
